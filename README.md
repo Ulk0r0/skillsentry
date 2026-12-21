@@ -275,3 +275,15 @@ Issues and PRs welcome — the fastest way to help is to add poisoned fixtures w
 ## License
 
 [MIT](LICENSE) — built for Hacktoberfest 2026, where AI belongs to everyone.
+
+
+## Reproducible experiments
+
+These lab notes include synthetic fixtures, raw results and a Node.js script tested with `@ulkoro/skillsentry@0.6.3` and AI disabled.
+
+- [Reading a 55/100 finding in a documentation warning](https://intothe.tech/learn/skillsentry-warning-control?utm_source=github&utm_medium=referral&utm_campaign=skillsentry_lab)
+- [Measuring static scan latency across three file sizes](https://intothe.tech/learn/skillsentry-static-benchmark?utm_source=github&utm_medium=referral&utm_campaign=skillsentry_lab)
+- [Choosing a project root for SARIF paths](https://intothe.tech/learn/skillsentry-sarif-paths?utm_source=github&utm_medium=referral&utm_campaign=skillsentry_lab)
+- [Counting MCP entries in a single JSON file](https://intothe.tech/learn/skillsentry-mcp-inventory?utm_source=github&utm_medium=referral&utm_campaign=skillsentry_lab)
+- [Checking Unicode names and UTF-8 byte counts](https://intothe.tech/learn/skillsentry-unicode?utm_source=github&utm_medium=referral&utm_campaign=skillsentry_lab)
+
