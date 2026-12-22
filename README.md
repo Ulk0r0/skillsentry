@@ -287,3 +287,5 @@ These lab notes include synthetic fixtures, raw results and a Node.js script tes
 - [Counting MCP entries in a single JSON file](https://intothe.tech/learn/skillsentry-mcp-inventory?utm_source=github&utm_medium=referral&utm_campaign=skillsentry_lab)
 - [Checking Unicode names and UTF-8 byte counts](https://intothe.tech/learn/skillsentry-unicode?utm_source=github&utm_medium=referral&utm_campaign=skillsentry_lab)
 
+
+- [Comparing SS-001 in a command, a quotation, a code block and an HTML comment](https://intothe.tech/learn/what-is-prompt-injection?utm_source=github&utm_medium=referral&utm_campaign=skill_context#context-test)
