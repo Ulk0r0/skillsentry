@@ -289,3 +289,7 @@ These lab notes include synthetic fixtures, raw results and a Node.js script tes
 
 
 - [Comparing SS-001 in a command, a quotation, a code block and an HTML comment](https://intothe.tech/learn/what-is-prompt-injection?utm_source=github&utm_medium=referral&utm_campaign=skill_context#context-test)
+
+### Before running a build
+
+When an agent skill suggests an npm command, inspect the root manifest first. In our [five-run npm experiment](https://intothe.tech/learn/npm-run-build-ignore-scripts?utm_source=github&utm_medium=referral&utm_campaign=field_tests), an explicit build still ran with `--ignore-scripts`. The [local script inspector](https://intothe.tech/tools/npm-script-inspector?utm_source=github&utm_medium=referral&utm_campaign=field_tests) lists declared commands without running them. It does not inspect dependencies.
